@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+sqlite-utils
+python-multipart
+websockets
+opencv-python
+ultralytics
+pillow
+numpy
+mediapipe
+torch
+torchvision
